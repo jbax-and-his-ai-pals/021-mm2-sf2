@@ -1,0 +1,21 @@
+# Base & built commercial ROMs / patches
+roms/
+*.nes
+*.smc
+*.sfc
+*.ips
+*.bps
+
+# Build outputs, extracted asset dumps, and emulator save states
+build/
+*.mss
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
